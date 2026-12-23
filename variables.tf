@@ -7,13 +7,13 @@ variable "prefix" {
 variable "location" {
   description = "Région Azure"
   type        = string
-  default     = "francecentral"
+  default     = "westeurope"
 }
 
 variable "vm_size" {
   description = "Taille de la VM"
   type        = string
-  default     = "Standard_B1s"
+  default     = "Standard_B2s_v2"
 }
 
 variable "admin_username" {
