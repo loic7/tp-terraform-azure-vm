@@ -7,7 +7,7 @@ variable "prefix" {
 variable "location" {
   description = "Région Azure"
   type        = string
-  default     = "westeurope"
+  default     = "denmarkeast"
 }
 
 variable "vm_size" {
